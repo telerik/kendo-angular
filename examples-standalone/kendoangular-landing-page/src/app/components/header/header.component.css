@@ -75,29 +75,22 @@
 .header-dashboard {
     display: flex;
     flex-direction: column;
-    width: min(100%, 39.375rem);
-    margin: 0 auto;
+    max-width: 39.375rem;
+    margin-inline-start: var(--kendo-spacing-2);
     gap: var(--kendo-spacing-7\.5);
 }
 
 .header-dashboard__panels {
     display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
+    flex-wrap: wrap;
     gap: var(--kendo-spacing-7\.5);
 }
 
 .header-dashboard__panel {
-    flex: 1;
+    flex: 1 1 18.5rem;
+    min-width: 0;
 }
 
 .k-form-buttons > .k-button-solid-primary {
     background-color: var(--kendo-color-primary);
-}
-
-@media (max-width: 991.98px) {
-    .header-dashboard__panels {
-        flex-direction: column;
-    }
-
 }

@@ -1,6 +1,6 @@
 # Kendo UI for Angular Landing Page Components
 
-This project is a collection of Kendo UI for Angular components that are used in [Overview Landing Page](https://www.telerik.com/kendo-angular-ui).
+This project provides the embedded component demos for the [Kendo UI for Angular overview page](https://www.telerik.com/kendo-angular-ui). The homepage owns the tabs and headings; the app renders only the selected demo, using the Meridian theme.
 
 ## Development server
 
@@ -10,7 +10,7 @@ To start a local development server, run:
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Once the server is running, open `http://localhost:4200/` for the default header demo. To preview a specific embed, use its existing hash route, such as `http://localhost:4200/#/overview/grid` or `http://localhost:4200/#/overview/layout`. The Layout demo has its own Drawer; it is not app-wide navigation.
 
 ## Code scaffolding
 
