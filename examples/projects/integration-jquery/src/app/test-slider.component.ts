@@ -1,6 +1,9 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { KENDO_SLIDER } from '@progress/kendo-angular-inputs';
 
 @Component({
+    imports: [FormsModule, KENDO_SLIDER],
     selector: 'app-test-slider',
     template: `
         <p>Kendo UI for Angular Slider:</p>

@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy, inject } from '@angular/core';
 
 declare var kendo: any;
 
@@ -11,9 +11,9 @@ declare var kendo: any;
     `
 })
 export class TestDiagramComponent implements AfterViewInit, OnDestroy {
-    @ViewChild('diagram', { static: true }) diagramEl: ElementRef;
+    private hostEl = inject(ElementRef);
 
-    constructor(private hostEl: ElementRef) {}
+    @ViewChild('diagram', { static: true }) diagramEl: ElementRef;
 
     ngAfterViewInit() {
         kendo.jQuery(this.diagramEl.nativeElement).kendoDiagram({

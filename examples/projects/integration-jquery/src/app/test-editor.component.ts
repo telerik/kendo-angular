@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy, inject } from '@angular/core';
 
 declare var kendo: any;
 
@@ -15,11 +15,11 @@ declare var kendo: any;
     `
 })
 export class TestEditorComponent implements AfterViewInit, OnDestroy {
+    private hostEl = inject(ElementRef);
+
     @ViewChild('editor', { static: true }) editorEl: ElementRef;
 
     public value: string;
-
-    constructor(private hostEl: ElementRef) { }
 
     ngAfterViewInit() {
         kendo.jQuery(this.editorEl.nativeElement).kendoEditor({

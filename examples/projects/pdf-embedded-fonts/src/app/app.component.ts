@@ -1,12 +1,16 @@
 import { Component } from '@angular/core';
+import { KENDO_BUTTONS } from '@progress/kendo-angular-buttons';
+import { KENDO_PDFEXPORT } from '@progress/kendo-angular-pdf-export';
 import { InvoiceRow } from './invoice-row';
 import { invoiceData } from './invoice-data';
+import { InvoiceComponent } from './invoice.component';
 
 @Component({
   selector: 'app-root',
+  imports: [KENDO_BUTTONS, KENDO_PDFEXPORT, InvoiceComponent],
   template: `
     <div class="example-config">
-      <button kendo-button (click)="pdf.saveAs('invoice.pdf')">
+      <button kendoButton (click)="pdf.saveAs('invoice.pdf')">
         Save As PDF...
       </button>
     </div>

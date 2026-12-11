@@ -29,7 +29,7 @@
     <kendo-grid-column field="unitPrice" title="Price" editor="numeric" filter="numeric"> </kendo-grid-column>
     <kendo-grid-command-column title="command" [width]="220">
         <ng-template kendoGridCellTemplate let-isNew="isNew">
-            <button kendoGridEditCommand [primary]="true">Edit</button>
+            <button kendoGridEditCommand themeColo]="primary">Edit</button>
             <button kendoGridRemoveCommand>Remove</button>
             <button kendoGridSaveCommand [disabled]="formGroup()?.invalid ?? false">
                 {{ isNew ? "Add" : "Update" }}

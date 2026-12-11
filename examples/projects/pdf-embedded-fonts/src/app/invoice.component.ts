@@ -1,9 +1,12 @@
-import { Component, Input } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { KENDO_GRID } from '@progress/kendo-angular-grid';
+import { KENDO_INTL } from '@progress/kendo-angular-intl';
 import { aggregateBy } from '@progress/kendo-data-query';
 import { InvoiceRow } from './invoice-row';
 
 @Component({
   selector: 'app-invoice',
+  imports: [KENDO_GRID, KENDO_INTL],
   template: `
     <div class="header">
         Blauer See Delikatessen
@@ -26,7 +29,7 @@ import { InvoiceRow } from './invoice-row';
     </div>
 
     <div class="items">
-      <kendo-grid [data]="data" scrollable="none">
+      <kendo-grid [data]="data()" scrollable="none">
         <kendo-grid-column field="productName" title="Product">
           <ng-template kendoGridFooterTemplate>
             Total
@@ -79,8 +82,7 @@ import { InvoiceRow } from './invoice-row';
   `]
 })
 export class InvoiceComponent {
-  @Input()
-  public data: InvoiceRow[] = [];
+  public data = input<InvoiceRow[]>([]);
 
   public rightAlign: any = { 'text-align': 'right' };
 
@@ -91,6 +93,6 @@ export class InvoiceComponent {
   }];
 
   public get totals(): any {
-    return aggregateBy(this.data, this.aggregates) || {};
+    return aggregateBy(this.data(), this.aggregates) || {};
   }
 }

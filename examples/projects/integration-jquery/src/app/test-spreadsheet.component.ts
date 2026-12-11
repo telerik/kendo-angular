@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy, inject } from '@angular/core';
 
 declare var kendo: any;
 
@@ -11,9 +11,9 @@ declare var kendo: any;
     `
 })
 export class TestSpreadsheetComponent implements AfterViewInit, OnDestroy {
-    @ViewChild('spreadsheet') spreadsheetEl: ElementRef;
+    private hostEl = inject(ElementRef);
 
-    constructor(private hostEl: ElementRef) {}
+    @ViewChild('spreadsheet') spreadsheetEl: ElementRef;
 
     ngAfterViewInit() {
       kendo.jQuery(this.spreadsheetEl.nativeElement).kendoSpreadsheet({

@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy, inject } from '@angular/core';
 
 declare var kendo: any;
 
@@ -11,9 +11,9 @@ declare var kendo: any;
     `
 })
 export class TestSchedulerComponent implements AfterViewInit, OnDestroy {
-    @ViewChild('scheduler', { static: true }) schedulerEl: ElementRef;
+    private hostEl = inject(ElementRef);
 
-    constructor(private hostEl: ElementRef) {}
+    @ViewChild('scheduler', { static: true }) schedulerEl: ElementRef;
 
     ngAfterViewInit() {
         kendo.jQuery(this.schedulerEl.nativeElement).kendoScheduler({

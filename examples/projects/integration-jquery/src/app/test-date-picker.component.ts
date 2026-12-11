@@ -1,8 +1,10 @@
-import { Component, ViewChild, ElementRef, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, ViewChild, ElementRef, AfterViewInit, OnDestroy, inject } from '@angular/core';
+import { DatePipe } from '@angular/common';
 
 declare var kendo: any;
 
 @Component({
+    imports: [DatePipe],
     selector: 'app-test-date-picker',
     template: `
         <h1 #h1Element>
@@ -13,12 +15,12 @@ declare var kendo: any;
     `
 })
 export class TestDatePickerComponent implements AfterViewInit, OnDestroy {
+    private hostEl = inject(ElementRef);
+
     @ViewChild('h1Element', { static: true }) el: ElementRef;
     @ViewChild('datePicker', { static: true }) datePickerEl: ElementRef;
 
     selectedDate: Date = new Date();
-
-    constructor(private hostEl: ElementRef) {}
 
     ngAfterViewInit() {
         kendo.jQuery(this.el.nativeElement).css('color', 'red');

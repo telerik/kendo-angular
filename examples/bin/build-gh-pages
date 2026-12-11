@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Builds example projects and deploys them to GH Pages
-WORKSPACE_PROJECTS=(integration-pwa integration-pwa-material)
+WORKSPACE_PROJECTS=(pdf-embedded-fonts integration-jquery integration-jquery-partial)
 set -e
 
 # Workspace Projects
@@ -11,7 +11,7 @@ rm -rf dist
 for PROJECT in "${WORKSPACE_PROJECTS[@]}"
 do
   echo Building ${PROJECT}
-  node --max_old_space_size=6144 ./node_modules/.bin/ng build ${PROJECT} --prod --base-href
+  node --max_old_space_size=6144 ./node_modules/.bin/ng build "${PROJECT}" --configuration production --base-href "/kendo-angular/${PROJECT}/"
 done
 
 # Copy static assets

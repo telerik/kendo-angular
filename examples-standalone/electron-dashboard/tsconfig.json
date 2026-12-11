@@ -2,11 +2,12 @@
   "compileOnSave": false,
   "compilerOptions": {
     "strict": true,
+    "skipLibCheck": true,
     "outDir": "./dist/out-tsc",
     "module": "es2022",
     "sourceMap": true,
     "declaration": false,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "emitDecoratorMetadata": true,
     "experimentalDecorators": true,
     "allowJs": true,
@@ -28,12 +29,7 @@
   ],
   "angularCompilerOptions": {
     "strictTemplates": true,
-    "fullTemplateTypeCheck": true,
-    "annotateForClosureCompiler": true,
     "strictInjectionParameters": true,
-    "skipTemplateCodegen": false,
-    "preserveWhitespaces": true,
-    "skipMetadataEmit": false,
-    "disableTypeScriptVersionCheck": true
+    "preserveWhitespaces": true
   }
 }

@@ -1,7 +1,8 @@
 import { Component, OnInit } from '@angular/core';
-import { GridDataResult, PageChangeEvent } from '@progress/kendo-angular-grid';
+import { KENDO_GRID, GridDataResult, PageChangeEvent } from '@progress/kendo-angular-grid';
 
 @Component({
+    imports: [KENDO_GRID],
     selector: 'app-test-grid',
     template: `
         <hr />
