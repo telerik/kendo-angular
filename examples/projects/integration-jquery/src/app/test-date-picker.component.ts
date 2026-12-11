@@ -1,8 +1,10 @@
 import { Component, ViewChild, ElementRef, AfterViewInit, OnDestroy } from '@angular/core';
+import { DatePipe } from '@angular/common';
 
 declare var kendo: any;
 
 @Component({
+    imports: [DatePipe],
     selector: 'app-test-date-picker',
     template: `
         <h1 #h1Element>

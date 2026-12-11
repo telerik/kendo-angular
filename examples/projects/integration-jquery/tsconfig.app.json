@@ -5,10 +5,9 @@
     "types": []
   },
   "files": [
-    "src/main.ts",
-    "src/polyfills.ts"
+    "src/main.ts"
   ],
   "include": [
-    "projects/integration-jquery/src/**/*.d.ts"
+    "src/**/*.d.ts"
   ]
 }

@@ -1,22 +1,18 @@
 import { Component, ViewChild, AfterViewInit, ElementRef, OnDestroy } from '@angular/core';
 import { products } from './products';
 
-declare var $: any;
-
 @Component({
     selector: 'app-root',
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.css']
 })
 export class AppComponent implements AfterViewInit, OnDestroy {
-    @ViewChild('pivot', { static: false }) pivot;
+    @ViewChild('pivot', { static: false }) pivot: ElementRef<HTMLDivElement>;
 
-    public pivotGrid;
-
-    constructor(private elementRef: ElementRef) { }
+    private pivotGrid?: kendo.ui.PivotGrid;
 
     ngAfterViewInit() {
-        this.pivotGrid = $(this.pivot.nativeElement).kendoPivotGrid({
+        this.pivotGrid = new kendo.ui.PivotGrid(this.pivot.nativeElement, {
             filterable: true,
             columnWidth: 120,
             height: 570,
@@ -48,10 +44,10 @@ export class AppComponent implements AfterViewInit, OnDestroy {
                 rows: [{ name: 'Discontinued', expand: true }],
                 measures: ['Sum']
             }
-        }).data('kendoPivotGrid');
+        });
     }
 
     ngOnDestroy(): void {
-        $.destroy(this.elementRef.nativeElement);
+        this.pivotGrid?.destroy();
     }
 }

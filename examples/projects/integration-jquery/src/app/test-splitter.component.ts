@@ -1,10 +1,13 @@
 import { Component, ViewChild, ElementRef, AfterViewInit, OnDestroy } from '@angular/core';
 
-import { GridDataResult, PageChangeEvent } from '@progress/kendo-angular-grid';
+import { FormsModule } from '@angular/forms';
+import { KENDO_SLIDER } from '@progress/kendo-angular-inputs';
+import { KENDO_GRID, GridDataResult, PageChangeEvent } from '@progress/kendo-angular-grid';
 
 declare var kendo: any;
 
 @Component({
+    imports: [FormsModule, KENDO_SLIDER, KENDO_GRID],
     selector: 'app-test-slider',
     template: `
         <p>Kendo UI for Angular Splitter with nested Angular components:</p>

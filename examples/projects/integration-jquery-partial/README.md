@@ -4,6 +4,8 @@ This Kendo UI for Angular sample project demonstrates how to add just the [Kendo
 
 The demo is referred to in the [Kendo UI for Angular official documentation](https://www.telerik.com/kendo-angular-ui/components) in the article on [Kendo UI for jQuery integration](https://www.telerik.com/kendo-angular-ui/components/framework/kendo-jquery/).
 
+The application imports only the PivotGrid and its filtering module from `@progress/kendo-ui` in `src/main.ts`. jQuery is loaded globally through the workspace's `scripts` configuration. Use widget modules compatible with the installed Kendo theme rather than an older custom JavaScript bundle.
+
 ## Getting Started
 
 1. Clone this repository by using your favorite Git client or by executing `git clone https://github.com/telerik/kendo-angular.git`.

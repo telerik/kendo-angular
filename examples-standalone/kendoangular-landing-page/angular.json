@@ -34,7 +34,7 @@
             ],
             "styles": [
               {
-                "input": "node_modules/@progress/kendo-theme-meridian/dist/meridian-main.scss"
+                "input": "node_modules/@progress/kendo-theme-meridian/dist/meridian-main.css"
               },
               "src/styles.css"
             ],
