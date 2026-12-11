@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, ElementRef, ViewChild, AfterViewInit, OnDestroy, inject } from '@angular/core';
 
 declare var kendo: any;
 
@@ -11,6 +11,8 @@ declare var kendo: any;
     `
 })
 export class TestGanttComponent implements AfterViewInit, OnDestroy {
+    private hostEl = inject(ElementRef);
+
     @ViewChild('gantt', { static: true }) ganttEl: ElementRef;
 
     private readonly serviceRoot = 'https://demos.telerik.com/kendo-ui/service';
@@ -92,8 +94,6 @@ export class TestGanttComponent implements AfterViewInit, OnDestroy {
             }
         }
     });
-
-    constructor(private hostEl: ElementRef) {}
 
     ngAfterViewInit() {
         kendo.jQuery(this.ganttEl.nativeElement).kendoGantt({

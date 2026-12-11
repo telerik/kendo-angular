@@ -2,6 +2,7 @@
   "compileOnSave": false,
   "compilerOptions": {
     "strict": true,
+    "skipLibCheck": true,
     "outDir": "./dist/out-tsc",
     "module": "es2022",
     "sourceMap": true,

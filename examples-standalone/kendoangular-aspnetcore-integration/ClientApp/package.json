@@ -64,7 +64,7 @@
     "@angular/compiler-cli": "^21.2.26",
     "@types/jasmine": "~4.3.1",
     "@types/jasminewd2": "~2.0.10",
-    "@types/node": "^18.16.3",
+    "@types/node": "^20.19.0",
     "jasmine-core": "~4.6.0",
     "karma": "~6.4.2",
     "karma-chrome-launcher": "~3.2.0",

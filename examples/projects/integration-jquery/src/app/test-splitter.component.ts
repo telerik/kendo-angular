@@ -1,4 +1,4 @@
-import { Component, ViewChild, ElementRef, AfterViewInit, OnDestroy } from '@angular/core';
+import { Component, ViewChild, ElementRef, AfterViewInit, OnDestroy, inject } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
 import { KENDO_SLIDER } from '@progress/kendo-angular-inputs';
@@ -41,7 +41,9 @@ declare var kendo: any;
     `
 })
 export class TestSplitterComponent implements AfterViewInit, OnDestroy {
-    constructor(private hostEl: ElementRef) {
+    private hostEl = inject(ElementRef);
+
+    constructor() {
         this.loadProducts();
     }
 

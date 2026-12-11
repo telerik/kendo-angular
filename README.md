@@ -91,7 +91,6 @@ This repository hosts sample applications that demonstrate the usage of Kendo UI
 | 📊 <a href="https://github.com/telerik/kendo-angular/tree/master/examples-standalone/grid-charts-integration">Grid & Charts Integration</a> | Component integration         |
 | ⚡ <a href="https://github.com/telerik/kendo-angular/tree/master/examples-standalone/grid-performance">Grid Performance</a>                  | Performance optimization      |
 | ⚙️ <a href="https://github.com/telerik/kendo-angular/tree/master/examples-standalone/electron-dashboard">Electron Dashboard</a>             | Electron desktop application  |
-| 🌍 <a href="https://github.com/telerik/kendo-angular/tree/master/examples-standalone/angular-universal">Angular Universal</a>               | Server-side rendering         |
 | 👥 <a href="https://github.com/telerik/kendo-angular/tree/master/examples-standalone/employee-onboarding">Employee Onboarding</a>           | HR workflow example           |
 
 Explore all <a href="https://github.com/telerik/kendo-angular/tree/master/examples-standalone">sample applications</a>.

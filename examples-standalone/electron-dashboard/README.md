@@ -42,6 +42,8 @@ With this sample, you can:
 
 The renderer retains its NgModule architecture and Zone.js change detection. The custom Webpack configuration is still used for both Electron and browser builds. Electron itself remains on v27.2.0; this Angular migration does not upgrade the desktop runtime.
 
+Both the main-process and renderer TypeScript configurations use `skipLibCheck` because Electron 27 and the current Node.js type declarations disagree on `process.noDeprecation`. Application source code is still type-checked.
+
 ## Getting Started
 
 *Clone this repository locally:*

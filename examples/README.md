@@ -9,9 +9,11 @@ Additional sample applications that cannot use the same workspace are located in
 The instructions for getting up and running with each sample project can be found in its `README.md` file in the [`projects` folder](./projects).
 
 
-## Hosted Examples
+## Supported Projects and Validation
 
-Currently, the example on [integrating Kendo UI for Angular with Progressive Web Applications](https://telerik.github.io/kendo-angular/integration-pwa) is deployed on GitHub pages.
+This Angular 21 workspace contains `pdf-embedded-fonts`, `integration-jquery`, and `integration-jquery-partial`. Use Node.js 22.12 or later in the Node.js 22 release line.
+
+Run `npm ci`, `npm run lint`, and `npm run build-all` from this directory to validate all three projects. The general-examples CI job runs the same commands.
 
 ## Creating a New Project
 
