@@ -2,13 +2,10 @@
 
 const path = require('path');
 const { execSync } = require('child_process');
-const { readdirSync } = require('fs');
 
 const projectsDir = path.resolve(__dirname, '../projects');
 
-const projects = readdirSync(projectsDir, { withFileTypes: true })
-    .filter(entry => entry.isDirectory())
-    .map(entry => entry.name);
+const projects = Object.keys(require('../angular.json').projects);
 
 projects.forEach(name => {
   console.log(`Building ${name}`);
